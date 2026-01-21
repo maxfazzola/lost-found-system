@@ -1,15 +1,13 @@
 <?php
 /**
  * Database Configuration
- * Update these values to match your XAMPP MySQL setup
- */
+*/
 
 class Database {
     private $host = "localhost";
     private $database = "findit_db";
     private $username = "root";
-    private $password = ""; // Default XAMPP MySQL has no password
-    private $conn;
+    private $password = ""; 
 
     public function getConnection() {
         $this->conn = null;
